@@ -4,3 +4,5 @@ Repozytorium zawiera wyłącznie zatwierdzone obrazy JPG przygotowane do publika
 
 Każda edycja ma osobny katalog `story-RRRR-MM-DD/` z pięcioma obrazami `story-01.jpg`–`story-05.jpg`.
 Przed wysłaniem relacji agent sprawdza, czy publiczne pliki są identyczne z zatwierdzonymi obrazami.
+
+Katalogi `ads-RRRR-MM-DD/` zawierają zatwierdzone filmy reklamowe MP4 (9:16) i ich miniatury JPG, publiczne z tego samego powodu: API Meta pobiera je przy tworzeniu reklam.
